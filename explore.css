@@ -1,0 +1,193 @@
+
+.back {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:  #3d3838;;
+    height: 80px;
+    padding: 0 30px;
+    animation: slideDown 0.8s  ease;    
+}
+.navlink{
+     border-radius: 60px;
+    background-color: #E6B800;
+    padding: 10px 18px;
+    position: relative;
+    transition: all 0.5s ease-in-out;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+/*Explore sections*/
+.explore-sec {
+    background-color: #F5E6B3;
+    border-left: 5px solid #E6B800;
+    padding: 40px;
+    margin: 30px auto;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeUp 0.8s ease;
+}
+
+/* .section h2 {
+    color: #2B2B2B;
+    margin-bottom: 15px;
+} */
+
+.explore-sec p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+#about #first::first-letter {
+    font-size: 40px;
+}
+/* Container */
+.branches-dropdown {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* Hidden by default */
+.branches-list {
+    display: none;
+    position: absolute;
+    top: 100%; /* directly below the title */
+    left: 0;
+    background-color: brown;
+    border-radius: 8px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    min-width: 180px;
+    /* z-index: 100; */
+}
+
+/* Branch items */
+.branches-list li {
+    padding: 10px 20px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.branches-list li:hover {
+    background-color: #5a2d0c; /* darker brown on hover */
+}
+
+/* Show the list on hover */
+.branches-dropdown:hover .branches-list {
+    display: block;
+}
+.academics-sec {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px;
+    animation: fadeUp 0.8s ease;
+    background-color: #F5E6B3;
+    border-radius: 12px;
+    /* box-shadow: 0 8px 20px rgba(0,0,0,0.1); */
+}
+
+.academics-sec h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #2B2B2B;
+    position: relative;
+}
+/* this is just to underline academics  */
+.academics-sec h2::after {
+    content: "";
+    width: 100px;
+    height: 4px;
+    background-color: #E6B800;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+.academics-sec h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #444444;
+}
+
+.academics-sec ul {
+    padding-left: 0;
+    margin-bottom: 25px;
+}
+
+.academics-sec li {
+    margin-bottom: 10px;
+    line-height: 1.8;
+    background-color: #E6B800;
+    border-radius: 10px;
+    padding: 10px 15px;
+    transition: all 0.4s ease;
+    list-style: none;
+}
+
+.academics-sec li:hover {
+    transform: translateX(10px);
+    background-color: #d4aa00;
+}
+
+/* instrument grid */
+.instrument {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.instrument li  {
+    background-color: #E6B800;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    transition: all 0.3s ease-in;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.instrument li:hover {
+    background-color: #d4aa00;
+    transform: translateY(-5px) scale(1.03);
+}
+/* Footer */
+footer {
+    background-color: #2B2B2B;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    animation: fadeIn 1s ease;
+}
+/* animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
